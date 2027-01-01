@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shreyasi Sawant | Computer Engineering Student</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- =========================
+     NAVIGATION BAR (Flexbox)
+========================== -->
+<header class="navbar">
+    <div class="container nav-container">
+        <a href="#top" class="nav-brand">Shreyasi Sawant</a>
+
+        <!-- Mobile Hamburger Button -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            &#9776;
+        </button>
+
+        <!-- Navigation Links + Theme Toggle -->
+        <nav class="nav-menu" id="navMenu">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#shop-demo" class="nav-link">Shop Demo</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle light or dark theme">
+                Dark
+            </button>
+        </nav>
+    </div>
+</header>
+
+<main id="top">
+
+    <!-- =========================
+         HERO / INTRO SECTION
+    ========================== -->
+    <section class="hero">
+        <div class="container">
+            <h1>Shreyasi Sawant</h1>
+            <p class="tagline">
+                Computer Engineering Student &nbsp;|&nbsp; Learning Full-Stack Web Development &nbsp;|&nbsp; QA Tester
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="https://github.com/ShreyasionGit" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                    GitHub: @ShreyasionGit
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         ABOUT SECTION
+    ========================== -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About</h2>
+            <p class="about-text">
+                I am a second-year Computer Engineering student building practical web and desktop apps while learning full-stack development. I also have hands-on QA testing experience on Test.io and a growing interest in cybersecurity.
+            </p>
+        </div>
+    </section>
+
+    <!-- =========================
+         SKILLS SECTION (CSS Grid)
+    ========================== -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+
+                <article class="card">
+                    <h3>Core Languages</h3>
+                    <ul class="clean-list">
+                        <li>Java</li>
+                        <li>Python (Basics)</li>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Currently Learning</h3>
+                    <ul class="clean-list">
+                        <li>JavaScript (ES6+)</li>
+                        <li>Full-Stack Web Development (Spring Boot, Thymeleaf, H2 basics)</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Testing &amp; QA</h3>
+                    <ul class="clean-list">
+                        <li>Exploratory Testing</li>
+                        <li>Reproduction Testing</li>
+                        <li>User Story Testing (Test.io)</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Tools</h3>
+                    <ul class="clean-list">
+                        <li>Git &amp; GitHub</li>
+                        <li>IntelliJ IDEA</li>
+                        <li>VS Code</li>
+                        <li>Canva</li>
+                        <li>Power BI (basics)</li>
+                    </ul>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         PROJECTS SECTION (CSS Grid)
+    ========================== -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+
+                <article class="card project-card">
+                    <div>
+                        <h3>Campus Connect</h3>
+                        <p>Student grievance &amp; notice portal with image proof uploads.</p>
+                        <div class="tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">Thymeleaf</span>
+                            <span class="tag">H2</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/ShreyasionGit" target="_blank" rel="noopener noreferrer" class="text-link">
+                            GitHub Repo &rarr;
+                        </a>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div>
+                        <h3>Pharmacy Inventory &amp; POS App</h3>
+                        <p>Simple desktop inventory tracker &amp; billing app.</p>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Tkinter</span>
+                            <span class="tag">CSV</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/ShreyasionGit" target="_blank" rel="noopener noreferrer" class="text-link">
+                            GitHub Repo &rarr;
+                        </a>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div>
+                        <h3>E-Commerce Landing Page</h3>
+                        <p>Responsive storefront demo with filtering, cart count, and form validation.</p>
+                        <div class="tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS Grid/Flexbox</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#shop-demo" class="text-link">Try Demo Below &darr;</a>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div>
+                        <h3>Interactive Web Pages</h3>
+                        <p>Small single-page HTML/CSS/JS practice builds with custom layouts and animations.</p>
+                        <div class="tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/ShreyasionGit" target="_blank" rel="noopener noreferrer" class="text-link">
+                            GitHub Repo &rarr;
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         EXPERIENCE STRIP
+    ========================== -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="exp-strip">
+                <div class="exp-item">
+                    <h3>QA Tester (Practice &amp; Badges)</h3>
+                    <p class="exp-meta">Test.io &middot; 2024 – Present</p>
+                    <p>Completed exploratory, reproduction, and user story tests and earned 8 badges submitting structured bug reports.</p>
+                </div>
+                <div class="exp-item">
+                    <h3>Python Intern</h3>
+                    <p class="exp-meta">Livetech India &middot; 3 Months</p>
+                    <p>Built beginner Python scripts and introductory Power BI dashboards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         E-COMMERCE DEMO SECTION
+    ========================== -->
+    <section id="shop-demo" class="section">
+        <div class="container">
+            <h2 class="section-title">Shop Demo</h2>
+
+            <div class="shop-hero">
+                <div class="shop-hero-text">
+                    <h3>Mini Desk &amp; Dev Storefront</h3>
+                    <p>Interactive demo with category filtering, a slide-out cart drawer, and a validated order inquiry form.</p>
+                    <a href="#order-form-section" class="btn btn-primary">Go to Order Form</a>
+                </div>
+                <button type="button" class="cart-indicator" id="openCartBtn">
+                    Cart (<span id="cartCount">0</span>) &middot; &#8377;<span id="cartTotal">0</span>
+                </button>
+            </div>
+
+            <!-- Category Filter Buttons -->
+            <div class="filter-bar">
+                <button type="button" class="filter-btn active" data-category="all">All</button>
+                <button type="button" class="filter-btn" data-category="Accessories">Accessories</button>
+                <button type="button" class="filter-btn" data-category="Templates">Templates</button>
+                <button type="button" class="filter-btn" data-category="Stationery">Stationery</button>
+            </div>
+
+            <!-- Dynamic Product Grid (rendered by script.js) -->
+            <div class="product-grid" id="productGrid"></div>
+
+            <!-- Demo Order / Inquiry Form -->
+            <div id="order-form-section" class="form-wrapper">
+                <h3>Demo Order / Inquiry</h3>
+                <p class="form-subtitle">Submit a sample inquiry to test live client-side validation (no real order is placed).</p>
+                <form id="orderForm" novalidate>
+                    <div class="form-group">
+                        <label for="orderName">Full Name</label>
+                        <input type="text" id="orderName" placeholder="Your name" />
+                        <span class="error-msg" id="orderNameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="orderEmail">Email</label>
+                        <input type="email" id="orderEmail" placeholder="you@example.com" />
+                        <span class="error-msg" id="orderEmailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="orderAddress">Delivery Address / Order Note</label>
+                        <textarea id="orderAddress" rows="3" placeholder="Enter a sample address or note..."></textarea>
+                        <span class="error-msg" id="orderAddressError"></span>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="orderConsent" />
+                        <label for="orderConsent">I understand this is a front-end demo form.</label>
+                    </div>
+                    <span class="error-msg" id="orderConsentError"></span>
+
+                    <button type="submit" class="btn btn-primary btn-full">Submit Demo Inquiry</button>
+                    <p class="success-msg" id="orderSuccess"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         CONTACT SECTION
+    ========================== -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="form-wrapper">
+                <p class="form-subtitle">Have a question or want to connect? Send a message below.</p>
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="contactName">Name</label>
+                        <input type="text" id="contactName" placeholder="Your name" />
+                        <span class="error-msg" id="contactNameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">Email</label>
+                        <input type="email" id="contactEmail" placeholder="you@example.com" />
+                        <span class="error-msg" id="contactEmailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">Message</label>
+                        <textarea id="contactMessage" rows="4" placeholder="Write your message..."></textarea>
+                        <span class="error-msg" id="contactMessageError"></span>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="contactConsent" />
+                        <label for="contactConsent">I consent to this form validating my input locally.</label>
+                    </div>
+                    <span class="error-msg" id="contactConsentError"></span>
+
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    <p class="success-msg" id="contactSuccess"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- =========================
+     SLIDE-OUT CART DRAWER
+========================== -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+    <div class="cart-panel-header">
+        <h3>Your Cart</h3>
+        <button type="button" class="close-btn" id="closeCartBtn" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is empty.</p>
+    </div>
+    <div class="cart-panel-footer">
+        <div class="cart-summary">
+            <span>Total</span>
+            <strong>&#8377;<span id="panelCartTotal">0</span></strong>
+        </div>
+        <a href="#order-form-section" class="btn btn-primary btn-full" id="checkoutLink">Proceed to Demo Form</a>
+    </div>
+</aside>
+
+<!-- =========================
+     FOOTER
+========================== -->
+<footer class="footer">
+    <div class="container footer-container">
+        <p>&copy; 2027 Shreyasi Sawant</p>
+        <a href="https://github.com/ShreyasionGit" target="_blank" rel="noopener noreferrer" class="text-link">
+            github.com/ShreyasionGit
+        </a>
+    </div>
+</footer>
+
+<!-- JavaScript files loaded at the bottom so all HTML elements exist first -->
+<script src="validation.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
